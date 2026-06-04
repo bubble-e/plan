@@ -1,0 +1,133 @@
+/* 집좀봐줘 — Design Tokens (CSS Variables)
+ * Figma 파일(YahCoZgN0qV0nIzi1nWkNv)에서 추출. src/styles/tokens.js와 동일한 값을 유지합니다.
+ * 3계층: Primitive → Semantic → Component (Semantic/Component는 Primitive를 참조) */
+
+:root {
+  /* ─── Primitive: Color ──────────────────────────── */
+  --color-white: #ffffff;
+
+  --color-navy-900: #00288e;
+  --color-blue-800: #1e40af;
+  --color-blue-400: #60a5fa;
+  --color-blue-200: #a8b8ff;
+  --color-blue-100: #dbeafe;
+
+  --color-orange-500: #fea619;
+  --color-orange-900: #684000;
+
+  --color-red-600: #ba1a1a;
+  --color-red-100: #ffdad6;
+  --color-red-900: #93000a;
+
+  --color-green-300: #4edea3;
+  --color-green-900: #005236;
+
+  --color-gray-50: #f7f9fb;
+  --color-gray-100: #f2f4f6;
+  --color-gray-200: #eceef0;
+  --color-gray-300: #e0e3e5;
+  --color-gray-400: #c4c5d5;
+  --color-gray-600: #757684;
+  --color-gray-700: #444653;
+  --color-gray-900: #191c1e;
+
+  /* ─── Primitive: Typography ─────────────────────── */
+  --font-family-base: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-17: 17px;
+  --font-size-20: 20px;
+
+  --line-height-15: 15px;
+  --line-height-16: 16px;
+  --line-height-20: 20px;
+  --line-height-24: 24px;
+  --line-height-25: 25px;
+  --line-height-28: 28px;
+
+  --letter-spacing-tight: -0.1px;
+  --letter-spacing-normal: 0;
+
+  /* ─── Primitive: Spacing ────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ─── Primitive: Radius ─────────────────────────── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ─── Primitive: Shadow ─────────────────────────── */
+  --shadow-sm: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-card: 0px 4px 6px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0px 10px 15px -3px rgba(0, 0, 0, 0.1), 0px 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  /* ─── Semantic: Color ───────────────────────────── */
+  --color-primary: var(--color-navy-900);
+  --color-primary-banner: var(--color-blue-800);
+  --color-accent: var(--color-orange-500);
+  --color-danger: var(--color-red-600);
+
+  --color-bg-page: var(--color-gray-50);
+  --color-bg-surface: var(--color-white);
+  --color-bg-subtle: var(--color-gray-100);
+  --color-bg-muted: var(--color-gray-200);
+
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-tertiary: var(--color-gray-600);
+  --color-text-on-primary: var(--color-white);
+  --color-text-link: var(--color-navy-900);
+
+  --color-border-default: var(--color-gray-200);
+  --color-border-strong: var(--color-gray-400);
+  --color-border-room: var(--color-gray-300);
+
+  --color-status-defect-bg: var(--color-red-100);
+  --color-status-defect-text: var(--color-red-900);
+  --color-status-done-bg: var(--color-green-300);
+  --color-status-done-text: var(--color-green-900);
+
+  /* ─── Component ─────────────────────────────────── */
+  --color-button-primary-bg: var(--color-primary);
+  --color-button-primary-text: var(--color-text-on-primary);
+
+  --color-nav-active-bg: var(--color-accent);
+  --color-nav-active-text: var(--color-orange-900);
+  --color-nav-inactive-text: var(--color-gray-700);
+  --color-fab-bg: var(--color-primary);
+
+  --color-progress-track: rgba(255, 255, 255, 0.2);
+  --color-progress-fill: var(--color-accent);
+
+  --color-banner-bg: var(--color-primary-banner);
+  --color-banner-subtitle: var(--color-blue-200);
+
+  --color-roombox-bg: var(--color-blue-100);
+  --color-roombox-border: var(--color-blue-400);
+  --color-room-cell-bg: var(--color-gray-100);
+  --color-room-cell-border: var(--color-border-room);
+  --color-room-active-border: var(--color-primary);
+
+  --color-delete-handle-bg: var(--color-red-600);
+  --color-resize-handle-bg: var(--color-gray-600);
+  --color-canvas-bg: var(--color-gray-100);
+  --color-canvas-border: var(--color-gray-400);
+}
